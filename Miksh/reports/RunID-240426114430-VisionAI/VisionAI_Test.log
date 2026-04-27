@@ -1,0 +1,14 @@
+11:44:40.025 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+11:44:40.287 [TestNG-test-Web-1] [INFO] Wait Username Field
+11:44:40.335 [TestNG-test-Web-1] [INFO] Enter Username
+11:44:42.358 [TestNG-test-Web-1] [INFO] Enter Password
+11:44:44.383 [TestNG-test-Web-1] [INFO] Click Sign In
+11:44:49.416 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+11:44:49.482 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+11:44:49.483 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+11:44:49.511 [TestNG-test-Web-1] [INFO] Verify user login and fetch video details from excel.
+11:44:49.511 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+11:44:49.515 [TestNG-test-Web-1] [PASS] VisionAI dashboard displayed successfully.
+11:44:49.557 [TestNG-test-Web-1] [INFO] Video Name from Excel: null
+11:44:49.558 [TestNG-test-Web-1] [INFO] Video URL from Excel: null
+11:44:49.580 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: PASSED

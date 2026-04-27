@@ -1,0 +1,30 @@
+11:32:23.659 [TestNG-test-Web-1] [INFO] Open Login Page
+11:32:23.912 [TestNG-test-Web-1] [INFO] Wait for Username field
+11:32:24.000 [TestNG-test-Web-1] [INFO] Enter Admin user Name
+11:32:24.013 [TestNG-test-Web-1] [INFO] Enter Admin password
+11:32:24.023 [TestNG-test-Web-1] [INFO] Click on Login button
+11:32:24.123 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+11:32:24.123 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+11:32:28.162 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+11:32:28.168 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+11:32:28.213 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:32:28.268 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:32:28.311 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:32:28.340 [TestNG-test-Web-1] [PASS] Clicked upload option
+11:32:28.381 [TestNG-test-Web-1] [INFO] Uploading video file
+11:32:28.395 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+11:32:28.459 [TestNG-test-Web-1] [INFO] wait for capture tab
+11:32:32.353 [TestNG-test-Web-1] [INFO] Clicked on Capture
+11:32:32.391 [TestNG-test-Web-1] [PASS] Click on Capture 
+11:32:32.432 [TestNG-test-Web-1] [INFO] wait for Processded video
+11:32:32.435 [TestNG-test-Web-1] [INFO] click on Processded video
+11:32:32.470 [TestNG-test-Web-1] [INFO] wait for chat tab
+11:32:32.672 [TestNG-test-Web-1] [INFO] chat about full video
+11:32:32.727 [TestNG-test-Web-1] [INFO] Clicked on Chat plceholder
+11:32:32.865 [TestNG-test-Web-1] [INFO] question Asked
+11:32:32.874 [TestNG-test-Web-1] [INFO] Clicked on send Tab
+11:32:32.915 [TestNG-test-Web-1] [PASS]  Processed and send question to video
+11:32:32.975 [TestNG-test-Web-1] [INFO] Get Actual Text
+11:32:40.426 [TestNG-test-Web-1] [FAIL] Text mismatch. Actual: The video shows a physical altercation between two men inside a train compartment. One man, wearing a black t-shirt, and another man, in a white shirt, are seen grappling and pushing each other. During the struggle, the man in the black t-shirt falls or is pushed onto a blue seat. He remains lying on the seat while other passengers, including a young boy, observe the scene. | Expected: The video shows a physical altercation between two men inside what appears to be a train compartment. One man in a black shirt is seen grappling with another man in a white shirt. Other passengers are present, observing the conflict. The man in the black shirt eventually falls onto a lower berth. | Expected: The video shows a physical altercation between two men inside what appears to be a train compartment. The men are seen pushing and grabbing each other aggressively. Other passengers are present, with some attempting to intervene and separate the individuals involved in the fight. A young boy is also visible, observing the incident from nearby.
+11:32:41.009 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: FAILED
+11:32:41.012 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Text mismatch. Actual: The video shows a physical altercation between two men inside a train compartment. One man, wearing a black t-shirt, and another man, in a white shirt, are seen grappling and pushing each other. During the struggle, the man in the black t-shirt falls or is pushed onto a blue seat. He remains lying on the seat while other passengers, including a young boy, observe the scene. | Expected: The video shows a physical altercation between two men inside what appears to be a train compartment. One man in a black shirt is seen grappling with another man in a white shirt. Other passengers are present, observing the conflict. The man in the black shirt eventually falls onto a lower berth. | Expected: The video shows a physical altercation between two men inside what appears to be a train compartment. The men are seen pushing and grabbing each other aggressively. Other passengers are present, with some attempting to intervene and separate the individuals involved in the fight. A young boy is also visible, observing the incident from nearby.

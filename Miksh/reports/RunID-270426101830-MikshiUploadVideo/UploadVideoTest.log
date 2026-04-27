@@ -1,0 +1,5 @@
+10:18:48.732 [TestNG-test-Web-1] [INFO] Open Login Page
+10:18:48.986 [TestNG-test-Web-1] [INFO] Click on Admin Tab
+10:19:19.086 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+10:19:19.087 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+10:19:19.105 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: SKIPPED

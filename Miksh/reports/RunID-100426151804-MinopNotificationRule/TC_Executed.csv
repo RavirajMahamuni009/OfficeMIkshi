@@ -1,0 +1,9 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+NotificationRuleTest,M_3726_Minop_Noti_Rule_08,PASSED,2026-04-10,15:18:33,15:18:39,00:00:05,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_09,PASSED,2026-04-10,15:18:43,15:18:51,00:00:08,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_10,PASSED,2026-04-10,15:19:04,15:19:04,00:00:00,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_11,PASSED,2026-04-10,15:19:09,15:19:17,00:00:07,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_12,PASSED,2026-04-10,15:19:21,15:19:25,00:00:04,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_13,PASSED,2026-04-10,15:19:29,15:19:30,00:00:01,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_14,PASSED,2026-04-10,15:19:34,15:19:45,00:00:11,
+NotificationRuleTest,M_3726_Minop_Noti_Rule_15,PASSED,2026-04-10,15:19:49,15:19:56,00:00:06,

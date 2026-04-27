@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,FAILED,2026-04-24,11:22:16,11:22:17,00:00:01,Dashboard not displayed: Dashboard not displayed

@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,PASSED,2026-04-24,14:00:45,14:00:49,00:00:04,

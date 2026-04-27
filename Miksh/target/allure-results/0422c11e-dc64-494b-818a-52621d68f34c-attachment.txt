@@ -1,0 +1,48 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Wait for Employee Attrition text
+
+Action:
+waitFor
+
+Attempted Locator:
+text=Employee Attrition
+
+Error Message:
+Error {
+  message='Timeout 5000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 5000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("text=Employee Attrition") to be visible
+
+
+Execution Steps:
+Info - This Method will test the valid Login by referring to saveed admin state..
+Info - Wait for Employee Attrition text
+FAIL - Error while navigating to Admin Dashboard: Error {
+  message='Timeout 5000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 5000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11748529461856878776\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("text=Employee Attrition") to be visible
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

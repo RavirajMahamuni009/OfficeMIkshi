@@ -1,0 +1,45 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Click OK
+
+Action:
+click
+
+Attempted Locator:
+//button[contains(@class,'swal2-confirm')]
+
+Error Message:
+For input string: "1000000010000"
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - Verify cut off time validation message is display when cutoof time is passed
+Info - canteen is selected
+Info - wait for slot name
+Info - Slot is selected
+Info - Click on Add meal
+Info - Item added
+Info - Click on Cart
+Info - Selected order is displayed
+Info - entered instructions
+Info - Clicked on place Order
+Info - Confirm order
+Info - Click OK
+FAIL -  Not check amount
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

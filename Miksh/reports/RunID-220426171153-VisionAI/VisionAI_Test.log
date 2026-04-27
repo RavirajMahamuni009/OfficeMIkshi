@@ -1,0 +1,3 @@
+17:12:25.888 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_minop_login_01
+17:12:25.888 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_minop_login_01
+17:12:25.909 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_Minop_Login_01 completed with status: SKIPPED

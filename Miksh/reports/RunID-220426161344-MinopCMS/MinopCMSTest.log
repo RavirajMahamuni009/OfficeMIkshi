@@ -1,0 +1,17 @@
+16:14:03.060 [TestNG-test-Web-1] [INFO] Open Login Page
+16:14:03.306 [TestNG-test-Web-1] [INFO] Click on Employee Tab
+16:14:03.446 [TestNG-test-Web-1] [INFO] Enter Company Code
+16:14:03.494 [TestNG-test-Web-1] [INFO] Enter Employee user Name
+16:14:03.499 [TestNG-test-Web-1] [INFO] Enter Admin Password
+16:14:03.507 [TestNG-test-Web-1] [INFO] Click on Sign In button
+16:14:06.128 [TestNG-test-Web-1] [INFO] Wait for Employee Guidelines text
+16:14:08.683 [TestNG-test-Web-1] [INFO] Starting test method: minopcmstest#m_689_minop_canteen_08
+16:14:08.684 [TestNG-test-Web-1] [INFO] Starting test: minopcmstest#m_689_minop_canteen_08
+16:14:08.707 [TestNG-test-Web-1] [INFO] Verify cut off time validation message is display when cutoof time is passed
+16:14:13.130 [TestNG-test-Web-1] [INFO] canteen is selected
+16:14:13.138 [TestNG-test-Web-1] [INFO] wait for slot name
+16:14:13.141 [TestNG-test-Web-1] [INFO] Slot is selected
+16:14:13.147 [TestNG-test-Web-1] [INFO] Click on Add meal
+16:14:43.153 [TestNG-test-Web-1] [FAIL]  Not check amount
+16:14:44.665 [TestNG-test-Web-1] [INFO] Test MinopCMSTest#M_689_Minop_canteen_08 completed with status: FAILED
+16:14:44.667 [TestNG-test-Web-1] [ERROR] M_689_Minop_canteen_08 -- Failure Reason:  Not check amount

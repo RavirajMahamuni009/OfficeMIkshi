@@ -1,0 +1,12 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,FAILED,2026-04-24,13:18:54,13:18:57,00:00:03,Not Click on CaptureError {
+  message='Timeout 100ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 100ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("xpath=(//button[text()='Capture moments'])[1]") to be visible
+

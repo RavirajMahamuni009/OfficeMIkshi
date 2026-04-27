@@ -1,0 +1,54 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Enter Admin user
+
+Action:
+click
+
+Attempted Locator:
+//span[contains(text(),'Admin')]
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text(),'Admin')]")
+
+
+Execution Steps:
+Info - This Method will verify Admin login automatically
+Info - Enter Admin user
+Info - Enter user
+PASS - Admin Dashboard Displayed successfully.
+Info - Enter Admin user
+Info - Enter password
+PASS - Admin Dashboard Displayed successfully.
+Info - Enter Admin user
+FAIL - Error while navigating to Admin Dashboard: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text(),'Admin')]")
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

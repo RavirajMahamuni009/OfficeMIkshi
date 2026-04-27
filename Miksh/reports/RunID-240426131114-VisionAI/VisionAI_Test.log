@@ -1,0 +1,17 @@
+13:11:23.876 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+13:11:24.134 [TestNG-test-Web-1] [INFO] Wait Username Field
+13:11:24.182 [TestNG-test-Web-1] [INFO] Enter Username
+13:11:26.200 [TestNG-test-Web-1] [INFO] Enter Password
+13:11:28.216 [TestNG-test-Web-1] [INFO] Click Sign In
+13:11:33.254 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+13:11:33.326 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+13:11:33.326 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+13:11:33.354 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+13:11:33.357 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+13:11:33.402 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:11:33.457 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:11:33.495 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:11:33.526 [TestNG-test-Web-1] [PASS] Clicked upload option
+13:11:33.574 [TestNG-test-Web-1] [INFO] Uploading video file
+13:11:33.597 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+13:11:33.710 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: PASSED

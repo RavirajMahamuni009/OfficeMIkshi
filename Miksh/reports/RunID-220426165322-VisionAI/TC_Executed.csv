@@ -1,0 +1,12 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_Minop_Login_01,FAILED,2026-04-22,16:53:29,16:54:00,00:00:31,Error while navigating to Admin Dashboard: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11430039511627580655\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text() | 'Admin')]")
+

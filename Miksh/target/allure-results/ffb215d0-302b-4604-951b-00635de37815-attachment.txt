@@ -1,0 +1,38 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Validate cutoff message after 14:00
+
+Action:
+getText
+
+Attempted Locator:
+//div[contains(@class,'toast-message')]
+
+Error Message:
+Expected cutoff message after 14:00 but not found
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - Verify cut off time validation message is display when cutoof time is passed
+Info - canteen is selected
+Info - wait forslot name
+Info - Slot is selected
+Info - Validate cutoff message after 14:00
+FAIL -  cutt off time message is not display even after cuttoff time is passedExpected cutoff message after 14:00 but not found
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

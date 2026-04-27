@@ -1,0 +1,85 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+select Attendance Approval
+
+Action:
+select
+
+Attempted Locator:
+//span[text()='Select Event']
+
+Error Message:
+Error {
+  message='Error: Element is not a <select> element
+  name='Error
+  stack='Error: Error: Element is not a <select> element
+    at CRExecutionContext.evaluateWithArguments (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\javascript.js:217:12)
+    at async ElementHandle.evaluateInUtility (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:124:14)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:480:23
+    at async ElementHandle._retryAction (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:274:22)
+    at async ElementHandle._selectOption (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:475:20)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:951:25
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:888:24)
+    at async Frame.selectOption (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:1127:12)
+}
+Call log:
+-   - waiting for locator("//span[text()='Select Event']")
+-     - locator resolved to <span title="Select Event" class="select2-selection__rendered" id="select2-ddleventmodulewise-container">Select Event</span>
+-   - attempting select option action
+-     - waiting for element to be visible and enabled
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Admin Tab
+Info - Enter Admin user Name
+Info - Enter Password
+Info - Click on Sign In Button
+Info - Wait for Employee Attrition text
+Info - This Method will verify Admin login automatically
+Info - Click on Add rule
+Info - Configuration page is display
+Info - Click on save
+Info -  title error meassge is display
+Info - Click on rule title
+Info -  rule title Added
+Info - Click on save
+Info -  description error meassge is display
+Info - Enter in Description
+Info - Click on save
+Info -  event error meassge is display
+Info - select Attendance Approval
+FAIL -  Novalidation in All fieldError {
+  message='Error: Element is not a <select> element
+  name='Error
+  stack='Error: Error: Element is not a <select> element
+    at CRExecutionContext.evaluateWithArguments (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\javascript.js:217:12)
+    at async ElementHandle.evaluateInUtility (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:124:14)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:480:23
+    at async ElementHandle._retryAction (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:274:22)
+    at async ElementHandle._selectOption (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\dom.js:475:20)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:951:25
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:888:24)
+    at async Frame.selectOption (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14357158745973141260\package\lib\server\frames.js:1127:12)
+}
+Call log:
+-   - waiting for locator("//span[text()='Select Event']")
+-     - locator resolved to <span title="Select Event" class="select2-selection__rendered" id="select2-ddleventmodulewise-container">Select Event</span>
+-   - attempting select option action
+-     - waiting for element to be visible and enabled
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

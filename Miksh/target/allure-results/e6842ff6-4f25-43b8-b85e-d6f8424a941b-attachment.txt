@@ -1,0 +1,80 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Click on radio button
+
+Action:
+click
+
+Attempted Locator:
+//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]
+
+Error Message:
+Error {
+  message='Error: strict mode violation: locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]") resolved to 2 elements:
+    1) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-off.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+    2) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-on.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]") resolved to 2 elements:
+    1) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-off.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+    2) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-on.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\javascript.js:217:12)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:923:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:888:24)
+    at async Frame.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:971:27)
+    at async FrameDispatcher.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\frameDispatcher.js:117:12)
+    at async ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\progress.js:98:22)
+    at async FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]")
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Admin Tab
+Info - Enter Admin user Name
+Info - Enter Password
+Info - Click on Sign In Button
+Info - Wait for Employee Attrition text
+Info - verify user is able to ON and OFF radio button
+Info - Click on radio button
+FAIL -  Radio button not work properlyError {
+  message='Error: strict mode violation: locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]") resolved to 2 elements:
+    1) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-off.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+    2) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-on.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]") resolved to 2 elements:
+    1) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-off.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+    2) <span class="bootstrap-switch-label"> </span> aka locator(".bootstrap-switch.bootstrap-switch-wrapper.bootstrap-switch-on.bootstrap-switch-small.bootstrap-switch-animate > .bootstrap-switch-container > .bootstrap-switch-label")
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\javascript.js:217:12)
+    at async C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:923:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:888:24)
+    at async Frame.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\frames.js:971:27)
+    at async FrameDispatcher.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\frameDispatcher.js:117:12)
+    at async ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\progress.js:98:22)
+    at async FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17269797381178053137\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("//table[@id='tblNotificationruleConfigDetails']//span[contains(@class,'bootstrap-switch-label')]")
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

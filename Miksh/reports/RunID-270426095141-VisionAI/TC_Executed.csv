@@ -1,0 +1,12 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,SKIPPED,2026-04-27,09:52:25,09:52:25,00:00:00,com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14480692378444427972\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14480692378444427972\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-14480692378444427972\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text() | 'Admin')]")
+

@@ -1,0 +1,7 @@
+09:41:49.740 [main] [INFO] === SUITE START === Default suite
+09:41:49.742 [main] [INFO] ======================================
+09:41:49.742 [main] [INFO] Execution Started for Suite: testng-customsuite
+09:41:49.743 [main] [INFO] ======================================
+09:41:59.260 [main] [INFO] === TEST CONTEXT START === Default test
+09:41:59.261 [main] [INFO] Execution started. Rerun mode: false
+09:41:59.385 [main] [INFO] Execution Finished for Suite: Default suite

@@ -1,0 +1,59 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+canteen is selected
+
+Action:
+select
+
+Attempted Locator:
+// select[@id='OrderCanteenId']
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("// select[@id='OrderCanteenId']")
+-     - waiting for" http://172.18.105.102:8082/cms/orders" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/cms/orders"
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - Verify employee is able Add to cart meal whne meal is available
+Info - canteen is selected
+FAIL - Employee has not selected canteen and slotError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-1431240563630044623\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("// select[@id='OrderCanteenId']")
+-     - waiting for" http://172.18.105.102:8082/cms/orders" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/cms/orders"
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

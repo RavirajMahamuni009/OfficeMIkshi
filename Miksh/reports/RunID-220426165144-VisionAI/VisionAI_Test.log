@@ -1,0 +1,33 @@
+16:51:52.492 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_minop_login_01
+16:51:52.493 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_minop_login_01
+16:51:52.609 [TestNG-test-Web-1] [INFO] This Method will verify Admin login automatically
+16:51:52.610 [TestNG-test-Web-1] [INFO] Enter Admin user
+16:51:52.657 [TestNG-test-Web-1] [INFO] Enter user
+16:51:52.664 [TestNG-test-Web-1] [PASS] Admin Dashboard Displayed successfully.
+16:51:52.829 [TestNG-test-Web-1] [INFO] Enter Admin user
+16:51:52.853 [TestNG-test-Web-1] [INFO] Enter password
+16:51:52.858 [TestNG-test-Web-1] [PASS] Admin Dashboard Displayed successfully.
+16:51:53.055 [TestNG-test-Web-1] [INFO] Enter Admin user
+16:52:23.064 [TestNG-test-Web-1] [FAIL] Error while navigating to Admin Dashboard: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text(),'Admin')]")
+
+16:52:23.756 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_Minop_Login_01 completed with status: FAILED
+16:52:23.759 [TestNG-test-Web-1] [ERROR] M_689_Minop_Login_01 -- Failure Reason: Error while navigating to Admin Dashboard: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13778885736249486657\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//span[contains(text(),'Admin')]")
+

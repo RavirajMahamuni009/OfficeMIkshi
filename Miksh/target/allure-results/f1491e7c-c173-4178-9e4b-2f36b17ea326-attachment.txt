@@ -1,0 +1,40 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+selcted order is display
+
+Action:
+isVisible
+
+Attempted Locator:
+//div[@class='ct-item-left']
+
+Error Message:
+Element is NOT visible: //div[@class='ct-item-left']
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - Verify employee is able Add to cart meal whne meal is available
+Info - canteen is selected
+Info - Slot is selected
+Info - Click on  Add meal one time 
+Info -  Click on close tab
+Info - Click on Cart
+Info - selcted order is display
+FAIL - Employee has not selected canteen and slotElement is NOT visible: //div[@class='ct-item-left']
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

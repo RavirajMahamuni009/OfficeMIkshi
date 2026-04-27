@@ -1,0 +1,7 @@
+16:22:38.228 [main] [INFO] === SUITE START === PW
+16:22:38.230 [main] [INFO] ======================================
+16:22:38.230 [main] [INFO] Execution Started for Suite: VisionAI_Multiuser
+16:22:38.230 [main] [INFO] ======================================
+16:22:39.150 [TestNG-tests-1] [INFO] === TEST CONTEXT START === VisionAI-Users
+16:22:39.151 [TestNG-tests-1] [INFO] Execution started. Rerun mode: false
+16:22:39.329 [main] [INFO] Execution Finished for Suite: PW

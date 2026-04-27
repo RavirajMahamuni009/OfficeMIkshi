@@ -1,0 +1,54 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Confirm order
+
+Action:
+click
+
+Attempted Locator:
+//button[contains(@class,'swal2-confirm')]
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5196519571493911289\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5196519571493911289\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5196519571493911289\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[contains(@class,'swal2-confirm')]")
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - Verify cut off time validation message is display when cutoof time is passed
+Info - canteen is selected
+Info - wait for slot name
+Info - Slot is selected
+Info - Click on Add meal
+Info - Item added
+Info - Click on Cart
+Info - Selected order is displayed
+Info - entered instructions
+Info - Clicked on place Order
+Info - Confirm order
+FAIL -  Not check amount
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

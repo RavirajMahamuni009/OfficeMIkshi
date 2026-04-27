@@ -1,0 +1,3 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,FAILED,2026-04-27,09:45:57,09:45:57,00:00:00,
+Method public void pw.test.visionAi.VisionAI_Test.M_689_VisionAi_Login_01(java.lang.reflect.Method | java.util.Map) requires a @DataProvider named : LoginData

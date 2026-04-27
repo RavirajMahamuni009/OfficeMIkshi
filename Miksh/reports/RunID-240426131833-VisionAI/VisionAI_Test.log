@@ -1,0 +1,40 @@
+13:18:44.943 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+13:18:45.190 [TestNG-test-Web-1] [INFO] Wait Username Field
+13:18:45.236 [TestNG-test-Web-1] [INFO] Enter Username
+13:18:47.339 [TestNG-test-Web-1] [INFO] Enter Password
+13:18:49.365 [TestNG-test-Web-1] [INFO] Click Sign In
+13:18:54.398 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+13:18:54.460 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+13:18:54.460 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+13:18:54.489 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+13:18:54.494 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+13:18:54.541 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:18:54.587 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:18:54.626 [TestNG-test-Web-1] [INFO] Clicked on sign in
+13:18:54.658 [TestNG-test-Web-1] [PASS] Clicked upload option
+13:18:54.697 [TestNG-test-Web-1] [INFO] Uploading video file
+13:18:54.712 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+13:18:54.762 [TestNG-test-Web-1] [INFO] click on capture
+13:18:54.873 [TestNG-test-Web-1] [FAIL] Not Click on CaptureError {
+  message='Timeout 100ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 100ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("xpath=(//button[text()='Capture moments'])[1]") to be visible
+
+13:18:58.248 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+13:18:58.251 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Not Click on CaptureError {
+  message='Timeout 100ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 100ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-5817760928940587095\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("xpath=(//button[text()='Capture moments'])[1]") to be visible
+

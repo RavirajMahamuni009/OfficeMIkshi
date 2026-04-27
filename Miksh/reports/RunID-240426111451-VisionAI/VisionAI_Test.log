@@ -1,0 +1,7 @@
+11:15:01.572 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+11:15:01.573 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+11:15:01.599 [TestNG-test-Web-1] [INFO] This method will verify VisionAI Admin login and dashboard navigation.
+11:15:01.602 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+11:15:01.620 [TestNG-test-Web-1] [FAIL] Dashboard not displayed: Dashboard not displayed
+11:15:02.315 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+11:15:02.318 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Dashboard not displayed: Dashboard not displayed

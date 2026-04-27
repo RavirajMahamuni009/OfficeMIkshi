@@ -1,0 +1,11 @@
+10:50:59.088 [TestNG-test-Web-1] [INFO] Open Login Page
+10:50:59.349 [TestNG-test-Web-1] [INFO] Wait for Username field
+10:50:59.396 [TestNG-test-Web-1] [INFO] Enter Admin user Name
+10:50:59.409 [TestNG-test-Web-1] [INFO] Enter Admin password
+10:50:59.418 [TestNG-test-Web-1] [INFO] Click on Login button
+10:50:59.609 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+10:50:59.609 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+10:50:59.634 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+10:50:59.637 [TestNG-test-Web-1] [FAIL] Dashboard not displayed: Dashboard not displayed
+10:51:00.317 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: FAILED
+10:51:00.319 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Dashboard not displayed: Dashboard not displayed

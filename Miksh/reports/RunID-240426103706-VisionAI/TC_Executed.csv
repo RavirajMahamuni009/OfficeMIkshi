@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,SKIPPED,2026-04-24,10:37:15,10:37:15,00:00:00,java.lang.RuntimeException: Login failed after 3 attempts.

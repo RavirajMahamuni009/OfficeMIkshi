@@ -1,0 +1,2 @@
+09:42:58.542 [main] [INFO] Test VisionAI_Test#M_689_Minop_Login_01 completed with status: FAILED
+09:42:58.545 [main] [ERROR] M_689_Minop_Login_01 -- Failure Reason: java.lang.RuntimeException: Failed to get the environment information

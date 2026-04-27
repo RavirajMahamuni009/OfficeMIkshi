@@ -1,0 +1,137 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Click on leave dropdown
+
+Action:
+click
+
+Attempted Locator:
+//select[@id='ddlLeaveType']
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//select[@id='ddlLeaveType']")
+-     - locator resolved to <select id="ddlLeaveType" name="ddlLeaveType" class="form-control input-sm">…</select>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     - waiting for element to be visible, enabled and stable
+-     - element is not visible
+-   2 × retrying click action
+-       - waiting 100ms
+-       - waiting for element to be visible, enabled and stable
+-       - element is not stable
+-   - retrying click action
+-     - waiting 500ms
+-     - waiting for" http://172.18.105.102:8082/ESS/LeaveRequest" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/ESS/LeaveRequest"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <select id="ddlLeaveType" name="ddlLeaveType" class="form-control input-sm">…</select>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     55 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info -  Adding 2 leave
+Info - Wait for leave type 
+Info - Click on Add leave tab
+Info - wait for element
+Info - Click on leave dropdown
+Info - select TLleave
+PASS - Add leave
+Info - Click on from date
+PASS -  clicked from date
+PASS -  select from date
+Info - Click on To  date
+PASS - clicked to date
+PASS -  select to date
+Info -  enter reason
+Info - Click on save tab
+PASS - leave Apply  done
+Info - Wait for leave type 
+Info - Click on Add leave tab
+Info - wait for element
+Info - Click on leave dropdown
+FAIL - Error while  Add leave Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-6146667334739453706\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//select[@id='ddlLeaveType']")
+-     - locator resolved to <select id="ddlLeaveType" name="ddlLeaveType" class="form-control input-sm">…</select>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     - waiting for element to be visible, enabled and stable
+-     - element is not visible
+-   2 × retrying click action
+-       - waiting 100ms
+-       - waiting for element to be visible, enabled and stable
+-       - element is not stable
+-   - retrying click action
+-     - waiting 500ms
+-     - waiting for" http://172.18.105.102:8082/ESS/LeaveRequest" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/ESS/LeaveRequest"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <select id="ddlLeaveType" name="ddlLeaveType" class="form-control input-sm">…</select>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     55 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

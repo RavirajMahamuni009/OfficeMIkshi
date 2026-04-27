@@ -1,0 +1,56 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Wait for  notification
+
+Action:
+waitFor
+
+Attempted Locator:
+//button[@id='btnnoti']
+
+Error Message:
+Error {
+  message='Timeout 5ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 5ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@id='btnnoti']") to be visible
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - verify when employee Apply leave request then notification suits to reporting person
+Info - refresh page
+Info - Wait for  notification
+FAIL - web notification not suits to reporting personError {
+  message='Timeout 5ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 5ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11703382443793076903\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@id='btnnoti']") to be visible
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

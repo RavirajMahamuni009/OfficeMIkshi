@@ -1,0 +1,9 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+NotificationRuleTest,M_3726_Minop_Noti_Rule_08,SKIPPED,2026-04-10,12:08:51,12:08:51,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_09,SKIPPED,2026-04-10,12:08:51,12:08:51,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_10,SKIPPED,2026-04-10,12:08:51,12:08:51,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_11,SKIPPED,2026-04-10,12:08:52,12:08:52,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_12,SKIPPED,2026-04-10,12:08:52,12:08:52,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_13,SKIPPED,2026-04-10,12:08:52,12:08:52,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_14,SKIPPED,2026-04-10,12:08:52,12:08:52,00:00:00,pw/utils/PWUtilities
+NotificationRuleTest,M_3726_Minop_Noti_Rule_15,SKIPPED,2026-04-10,12:08:52,12:08:52,00:00:00,pw/utils/PWUtilities

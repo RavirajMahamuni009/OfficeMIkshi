@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+MinopCMSTest,M_689_Minop_canteen_08,FAILED,2026-04-22,16:14:08,16:14:44,00:00:35, Not check amount

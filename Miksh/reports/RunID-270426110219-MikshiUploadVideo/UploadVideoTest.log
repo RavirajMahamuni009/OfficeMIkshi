@@ -1,0 +1,42 @@
+11:02:28.239 [TestNG-test-Web-1] [INFO] Open Login Page
+11:02:28.487 [TestNG-test-Web-1] [INFO] Wait for Username field
+11:02:28.533 [TestNG-test-Web-1] [INFO] Enter Admin user Name
+11:02:28.545 [TestNG-test-Web-1] [INFO] Enter Admin password
+11:02:28.555 [TestNG-test-Web-1] [INFO] Click on Login button
+11:02:28.738 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+11:02:28.739 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+11:02:32.782 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+11:02:32.793 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+11:02:32.849 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:02:32.905 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:02:32.943 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:02:32.976 [TestNG-test-Web-1] [PASS] Clicked upload option
+11:02:33.014 [TestNG-test-Web-1] [INFO] Uploading video file
+11:02:33.029 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+11:02:33.080 [TestNG-test-Web-1] [INFO] wait for capture tab
+11:02:36.953 [TestNG-test-Web-1] [INFO] Clicked on Capture
+11:02:36.993 [TestNG-test-Web-1] [PASS] Click on Capture 
+11:02:37.034 [TestNG-test-Web-1] [INFO] wait for chat tab
+11:03:07.038 [TestNG-test-Web-1] [FAIL] Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[normalize-space()='Chat about full video']") to be visible
+
+11:03:07.600 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: FAILED
+11:03:07.603 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[normalize-space()='Chat about full video']") to be visible
+

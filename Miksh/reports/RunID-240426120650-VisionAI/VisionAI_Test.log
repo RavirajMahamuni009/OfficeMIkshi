@@ -1,0 +1,37 @@
+12:07:04.755 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+12:07:05.392 [TestNG-test-Web-1] [INFO] Wait Username Field
+12:07:05.533 [TestNG-test-Web-1] [INFO] Enter Username
+12:07:07.877 [TestNG-test-Web-1] [INFO] Enter Password
+12:07:09.889 [TestNG-test-Web-1] [INFO] Click Sign In
+12:07:14.927 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+12:07:14.996 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+12:07:14.997 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+12:07:15.024 [TestNG-test-Web-1] [INFO] This method will verify VisionAI Admin login and dashboard navigation.
+12:07:15.027 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+12:07:15.030 [TestNG-test-Web-1] [PASS] VisionAI dashboard displayed successfully.
+12:07:15.075 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:07:15.132 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:07:15.175 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:07:45.181 [TestNG-test-Web-1] [FAIL]  Not Click on Upload videoError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("xpath=(//div[@class='flex items-start justify-between gap-4'])[2]")
+
+12:07:45.794 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+12:07:45.807 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason:  Not Click on Upload videoError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-18245713917384986911\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("xpath=(//div[@class='flex items-start justify-between gap-4'])[2]")
+

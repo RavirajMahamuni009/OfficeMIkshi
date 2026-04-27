@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,SKIPPED,2026-04-24,17:36:47,17:36:47,00:00:00,java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "dataMap" is null

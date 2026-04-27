@@ -1,0 +1,32 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Dashboard is displayed
+
+Action:
+isVisible
+
+Attempted Locator:
+//h1[text()='Dashboard']
+
+Error Message:
+Dashboard not displayed
+
+Execution Steps:
+Info - Open Login Page
+Info - Wait for Username field
+Info - Enter Admin user Name
+Info - Enter Admin password
+Info - Click on Login button
+Info - Dashboard is displayed
+FAIL - Dashboard not displayed: Dashboard not displayed
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

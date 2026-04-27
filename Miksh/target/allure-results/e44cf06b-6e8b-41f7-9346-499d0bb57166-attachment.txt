@@ -1,0 +1,40 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Uploaded file
+
+Action:
+uploadFile
+
+Attempted Locator:
+input[type='file']
+
+Error Message:
+java.lang.NullPointerException: Cannot invoke "String.isEmpty()" because "segment" is null
+
+Execution Steps:
+Info - Open Vision Login Page
+Info - Wait Username Field
+Info - Enter Username
+Info - Enter Password
+Info - Click Sign In
+Info - Wait Dashboard URL
+Info - This method will verify VisionAI Admin login and dashboard navigation.
+Info - Dashboard is displayed
+PASS - VisionAI dashboard displayed successfully.
+Info - Clicked on sign in
+Info - Clicked on sign in
+Info - Clicked on sign in
+PASS -  Click on  Upload video
+Info - Uploaded file
+FAIL -  Not Click on Upload videojava.lang.NullPointerException: Cannot invoke "String.isEmpty()" because "segment" is null
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

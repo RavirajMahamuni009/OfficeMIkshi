@@ -1,0 +1,71 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Value Added
+
+Action:
+fill
+
+Attempted Locator:
+id = Value
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("id= Value")
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Admin Tab
+Info - Enter Admin user Name
+Info - Enter Password
+Info - Click on Sign In Button
+Info - Wait for Employee Attrition text
+Info - This Method will verify Admin login automatically
+Info - Click on Add rule
+Info - Configuration page is display
+Info - Click on save
+Info -  title error meassge is display
+Info - Click on rule title
+Info -  rule title Added
+Info - Click on save
+Info -  description error meassge is display
+Info - Enter in Description
+Info - Click on save
+Info -  event error meassge is display
+Info - select Attendance Approval
+Info - Click on save
+Info - operator error meassge is display
+Info - select = operator
+Info - Click on save
+Info -  description error meassge is display
+Info - Value Added
+FAIL -  Novalidation in All fieldError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15781037182884405959\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("id= Value")
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

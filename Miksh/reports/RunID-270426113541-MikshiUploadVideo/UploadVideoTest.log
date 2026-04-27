@@ -1,0 +1,30 @@
+11:35:53.015 [TestNG-test-Web-1] [INFO] Open Login Page
+11:35:53.271 [TestNG-test-Web-1] [INFO] Wait for Username field
+11:35:53.316 [TestNG-test-Web-1] [INFO] Enter Admin user Name
+11:35:53.328 [TestNG-test-Web-1] [INFO] Enter Admin password
+11:35:53.337 [TestNG-test-Web-1] [INFO] Click on Login button
+11:35:53.436 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+11:35:53.437 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+11:35:57.480 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+11:35:57.485 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+11:35:57.530 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:35:57.567 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:35:57.610 [TestNG-test-Web-1] [INFO] Clicked on sign in
+11:35:57.643 [TestNG-test-Web-1] [PASS] Clicked upload option
+11:35:57.682 [TestNG-test-Web-1] [INFO] Uploading video file
+11:35:57.698 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+11:35:57.748 [TestNG-test-Web-1] [INFO] wait for capture tab
+11:36:00.623 [TestNG-test-Web-1] [INFO] Clicked on Capture
+11:36:00.655 [TestNG-test-Web-1] [PASS] Click on Capture 
+11:36:00.704 [TestNG-test-Web-1] [INFO] wait for Processded video
+11:36:00.706 [TestNG-test-Web-1] [INFO] click on Processded video
+11:36:00.735 [TestNG-test-Web-1] [INFO] wait for chat tab
+11:36:00.934 [TestNG-test-Web-1] [INFO] chat about full video
+11:36:00.992 [TestNG-test-Web-1] [INFO] Clicked on Chat plceholder
+11:36:01.104 [TestNG-test-Web-1] [INFO] question Asked
+11:36:01.109 [TestNG-test-Web-1] [INFO] Clicked on send Tab
+11:36:01.148 [TestNG-test-Web-1] [PASS]  Processed and send question to video
+11:36:01.204 [TestNG-test-Web-1] [INFO] Get Actual Text
+11:36:10.218 [TestNG-test-Web-1] [FAIL] Text mismatch. Actual: The video depicts a physical altercation between two men inside what appears to be a train compartment. A man in a black t-shirt is seen grappling with another man in a white shirt, pulling and pushing each other. The man in the black t-shirt eventually pushes the other man down onto a blue seat. Other passengers are visible in the background, observing the incident. | Expected: The video shows a physical altercation between two men inside a train compartment. One man, wearing a black t-shirt, and another man, in a white shirt, are seen grappling and pushing each other. During the struggle, the man in the black t-shirt falls or is pushed onto a blue seat. He remains lying on the seat while other passengers, including a young boy, observe the scene.
+11:36:10.759 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: FAILED
+11:36:10.762 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Text mismatch. Actual: The video depicts a physical altercation between two men inside what appears to be a train compartment. A man in a black t-shirt is seen grappling with another man in a white shirt, pulling and pushing each other. The man in the black t-shirt eventually pushes the other man down onto a blue seat. Other passengers are visible in the background, observing the incident. | Expected: The video shows a physical altercation between two men inside a train compartment. One man, wearing a black t-shirt, and another man, in a white shirt, are seen grappling and pushing each other. During the struggle, the man in the black t-shirt falls or is pushed onto a blue seat. He remains lying on the seat while other passengers, including a young boy, observe the scene.

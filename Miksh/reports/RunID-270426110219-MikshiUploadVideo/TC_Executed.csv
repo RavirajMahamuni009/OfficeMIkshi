@@ -1,0 +1,12 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+UploadVideoTest,M_689_VisionAi_Login_01,FAILED,2026-04-27,11:02:28,11:03:07,00:00:38,Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[normalize-space()='Chat about full video']") to be visible
+

@@ -1,0 +1,51 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Get Actual Text
+
+Action:
+getText
+
+Attempted Locator:
+(//div[@class='prose prose-sm max-w-none text-slate-800 break-words'])[2]
+
+Error Message:
+null
+
+Execution Steps:
+Info - Open Login Page
+Info - Wait for Username field
+Info - Enter Admin user Name
+Info - Enter Admin password
+Info - Click on Login button
+Info - Dashboard is displayed
+PASS - Dashboard displayed successfully
+Info - Clicked on sign in
+Info - Clicked on sign in
+Info - Clicked on sign in
+PASS - Clicked upload option
+Info - Uploading video file
+PASS - Video uploaded successfully
+Info - wait for capture tab
+Info - Clicked on Capture
+PASS - Click on Capture 
+Info - wait for Processded video
+Info - click on Processded video
+Info - wait for chat tab
+Info - chat about full video
+Info - Clicked on Chat plceholder
+Info - question Asked
+Info - Clicked on send Tab
+PASS -  Processed and send question to video
+Info - Get Actual Text
+FAIL - Text mismatch. Actual: The video shows a physical altercation between two men inside what appears to be a train compartment. One man in a black shirt is seen grappling with another man in a white shirt. Other passengers are present, observing the conflict. The man in the black shirt eventually falls onto a lower berth. | Expected: The video shows a physical altercation between two men inside what appears to be a train compartment. The men are seen pushing and grabbing each other aggressively. Other passengers are present, with some attempting to intervene and separate the individuals involved in the fight. A young boy is also visible, observing the incident from nearby.
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

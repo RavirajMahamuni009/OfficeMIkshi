@@ -1,0 +1,14 @@
+16:57:54.279 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_minop_login_01
+16:57:54.279 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_minop_login_01
+16:57:54.301 [TestNG-test-Web-1] [INFO] This Method will verify Admin login automatically
+16:57:54.303 [TestNG-test-Web-1] [INFO] Enter Admin user
+16:57:54.350 [TestNG-test-Web-1] [INFO] Enter user
+16:57:54.358 [TestNG-test-Web-1] [PASS]  user enter.
+16:57:54.520 [TestNG-test-Web-1] [INFO] Enter Admin user
+16:57:54.545 [TestNG-test-Web-1] [INFO] Enter password
+16:57:54.551 [TestNG-test-Web-1] [PASS] password Enter
+16:57:54.712 [TestNG-test-Web-1] [INFO] dashboard is display
+16:57:54.734 [TestNG-test-Web-1] [PASS]  Clicked on sign in
+16:57:54.889 [TestNG-test-Web-1] [INFO] dashboard is display
+16:57:54.891 [TestNG-test-Web-1] [PASS] Admin Dashboard Displayed successfully.
+16:57:55.064 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_Minop_Login_01 completed with status: PASSED

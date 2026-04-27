@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_parrallelTest,M_689_VisionAi_Login_01,FAILED,2026-04-24,16:26:01,16:26:01,00:00:00,java.lang.RuntimeException: java.io.FileNotFoundException: data\TestData.xlsm (The system cannot find the file specified)

@@ -1,0 +1,59 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Click on  place order
+
+Action:
+click
+
+Attempted Locator:
+//button[@class='swal2-confirm swal-confirm-button-class swal2-styled']
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@class='swal2-confirm swal-confirm-button-class swal2-styled']")
+
+
+Execution Steps:
+Info -  Verify user is able Add instruction and place order
+Info - canteen is selected
+Info - Slot is selected
+Info - Click on  Add meal one time 
+Info -  Click on close tab
+Info - Click on Cart
+Info - selcted order is display
+PASS - Employee has selected canteen and slot
+Info - Click on instructions
+Info - entered instructions
+Info - Clicked on place Order
+Info - Confirm order pop up display
+Info - Click on  place order
+FAIL - Employee has not selected canteen and slotError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-13228476454900910688\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@class='swal2-confirm swal-confirm-button-class swal2-styled']")
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

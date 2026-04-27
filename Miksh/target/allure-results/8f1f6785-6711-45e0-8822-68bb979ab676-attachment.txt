@@ -1,0 +1,36 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+check policy is visible
+
+Action:
+checkVisible
+
+Attempted Locator:
+//h4[text()=' My Policy Details']
+
+Error Message:
+Element is NOT visible: //h4[text()=' My Policy Details']
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Employee Tab
+Info - Enter Company Code
+Info - Enter Employee user Name
+Info - Enter Admin Password
+Info - Click on Sign In button
+Info - Wait for Employee Guidelines text
+Info - This Method will test the valid Employee Login functionality.
+Info - CLick on View Policy 
+Info - check policy is visible
+FAIL - Policy is display after click on view policyElement is NOT visible: //h4[text()=' My Policy Details']
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

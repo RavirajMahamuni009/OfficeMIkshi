@@ -1,0 +1,19 @@
+12:42:30.526 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+12:42:31.002 [TestNG-test-Web-1] [INFO] Wait Username Field
+12:42:31.048 [TestNG-test-Web-1] [INFO] Enter Username
+12:42:33.062 [TestNG-test-Web-1] [INFO] Enter Password
+12:42:35.076 [TestNG-test-Web-1] [INFO] Click Sign In
+12:42:40.108 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+12:42:40.235 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+12:42:40.235 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+12:42:40.261 [TestNG-test-Web-1] [INFO] This method will verify VisionAI Admin login and dashboard navigation.
+12:42:40.283 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+12:42:40.286 [TestNG-test-Web-1] [PASS] VisionAI dashboard displayed successfully.
+12:42:40.342 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:42:40.397 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:42:40.454 [TestNG-test-Web-1] [INFO] Clicked on sign in
+12:42:40.484 [TestNG-test-Web-1] [PASS]  Click on  Upload video
+12:42:40.777 [TestNG-test-Web-1] [INFO] Uploaded file
+12:42:40.777 [TestNG-test-Web-1] [FAIL]  Not Click on Upload videojava.lang.NullPointerException: Cannot invoke "String.isEmpty()" because "segment" is null
+12:42:41.334 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+12:42:41.336 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason:  Not Click on Upload videojava.lang.NullPointerException: Cannot invoke "String.isEmpty()" because "segment" is null

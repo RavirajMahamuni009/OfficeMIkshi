@@ -1,0 +1,63 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+wait for chat tab
+
+Action:
+waitFor
+
+Attempted Locator:
+ //button[normalize-space()='Chat about full video']
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[normalize-space()='Chat about full video']") to be visible
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Wait for Username field
+Info - Enter Admin user Name
+Info - Enter Admin password
+Info - Click on Login button
+Info - Dashboard is displayed
+PASS - Dashboard displayed successfully
+Info - Clicked on sign in
+Info - Clicked on sign in
+Info - Clicked on sign in
+PASS - Clicked upload option
+Info - Uploading video file
+PASS - Video uploaded successfully
+Info - wait for capture tab
+Info - Clicked on Capture
+PASS - Click on Capture 
+Info - wait for chat tab
+FAIL - Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15020797650091937312\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[normalize-space()='Chat about full video']") to be visible
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

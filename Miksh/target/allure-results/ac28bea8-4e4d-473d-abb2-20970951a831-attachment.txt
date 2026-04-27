@@ -1,0 +1,55 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+wait for message
+
+Action:
+waitFor
+
+Attempted Locator:
+//div[text()='NotificationRuleConfig Inactive Successfully.']
+
+Error Message:
+Error {
+  message='Timeout 10ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 10ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//div[text()='NotificationRuleConfig Inactive Successfully.']") to be visible
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Admin Tab
+Info - Enter Admin user Name
+Info - Enter Password
+Info - Click on Sign In Button
+Info - Wait for Employee Attrition text
+Info - verify user is able to ON and OFF radio button
+Info - Click on radio button
+Info - wait for message
+FAIL -  Radio button not work properlyError {
+  message='Timeout 10ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 10ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-602553197817451739\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//div[text()='NotificationRuleConfig Inactive Successfully.']") to be visible
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

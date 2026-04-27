@@ -1,0 +1,181 @@
+You are an expert QA automation engineer.
+Analyze the following Playwright test failure and provide root cause and suggested fix.
+
+Test Step:
+Click on checkbox
+
+Action:
+click
+
+Attempted Locator:
+//label[contains(., 'In- App Notification')]//input
+
+Error Message:
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\dispatchers\dispatcher.js:325:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("//label[contains(., 'In- App Notification')]//input")
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     - waiting for element to be visible, enabled and stable
+-     - element is visible, enabled and stable
+-     - scrolling into view if needed
+-     - done scrolling
+-     - <div role="dialog" class="modal fade" id="AddRules_modal" data-keyboard="false" data-backdrop="static">…</div> intercepts pointer events
+-   - retrying click action
+-     - waiting for element to be visible, enabled and stable
+-     - element is not stable
+-   - retrying click action
+-     - waiting 20ms
+-     - waiting for element to be visible, enabled and stable
+-     - element is not stable
+-   - retrying click action
+-     - waiting 100ms
+-     - waiting for" http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     34 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+-     - waiting for" http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     16 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+
+
+Execution Steps:
+Info - Open Login Page
+Info - Click on Admin Tab
+Info - Enter Admin user Name
+Info - Enter Password
+Info - Click on Sign In Button
+Info - Wait for Employee Attrition text
+Info - This Method will verify Admin login automatically
+Info - Click on Add rule
+Info - Configuration page is display
+Info - Click on save
+Info -  title error meassge is display
+Info - Click on rule title
+Info -  rule title Added
+Info - Click on save
+Info -  description error meassge is display
+Info - Enter in Description
+Info - Click on save
+Info -  event error meassge is display
+Info - select Attendance Approval
+Info - Click on save
+Info - operator error meassge is display
+Info - select = operator
+Info - Click on save
+Info -  description error meassge is display
+Info - Value Added
+Info - Click on save
+Info - Click on checkbox
+FAIL -  Novalidation in All fieldError {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-17037236347186638095\package\lib\server\dispatchers\dispatcher.js:325:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("//label[contains(., 'In- App Notification')]//input")
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     - waiting for element to be visible, enabled and stable
+-     - element is visible, enabled and stable
+-     - scrolling into view if needed
+-     - done scrolling
+-     - <div role="dialog" class="modal fade" id="AddRules_modal" data-keyboard="false" data-backdrop="static">…</div> intercepts pointer events
+-   - retrying click action
+-     - waiting for element to be visible, enabled and stable
+-     - element is not stable
+-   - retrying click action
+-     - waiting 20ms
+-     - waiting for element to be visible, enabled and stable
+-     - element is not stable
+-   - retrying click action
+-     - waiting 100ms
+-     - waiting for" http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     34 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+-     - waiting for" http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig" navigation to finish...
+-     - navigated to "http://172.18.105.102:8082/NotificationAlert/Notificationruleconfig"
+-     - waiting for element to be visible, enabled and stable
+-   - element was detached from the DOM, retrying
+-     - locator resolved to <input id="inAppCheck" type="checkbox" name="inAppCheck"/>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is not visible
+-     - retrying click action
+-       - waiting 100ms
+-     16 × waiting for element to be visible, enabled and stable
+-        - element is not visible
+-      - retrying click action
+-        - waiting 500ms
+
+
+Console Errors:
+
+Network Failures:
+
+Please provide:
+1. Root cause
+2. Whether it is Automation issue or Application issue
+3. Suggested fix

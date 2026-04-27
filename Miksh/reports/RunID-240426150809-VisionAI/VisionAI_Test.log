@@ -1,0 +1,43 @@
+15:08:19.242 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+15:08:19.599 [TestNG-test-Web-1] [INFO] Wait Username Field
+15:08:19.648 [TestNG-test-Web-1] [INFO] Enter Username
+15:08:21.673 [TestNG-test-Web-1] [INFO] Enter Password
+15:08:23.687 [TestNG-test-Web-1] [INFO] Click Sign In
+15:08:28.721 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+15:08:28.785 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+15:08:28.785 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+15:08:28.807 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+15:08:28.811 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+15:08:28.849 [TestNG-test-Web-1] [INFO] Clicked on sign in
+15:08:28.907 [TestNG-test-Web-1] [INFO] Clicked on sign in
+15:08:28.953 [TestNG-test-Web-1] [INFO] Clicked on sign in
+15:08:28.995 [TestNG-test-Web-1] [PASS] Clicked upload option
+15:08:29.047 [TestNG-test-Web-1] [INFO] Uploading video file
+15:08:29.062 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+15:08:29.129 [TestNG-test-Web-1] [INFO] wait for capture tab
+15:08:33.510 [TestNG-test-Web-1] [INFO] Clicked on Capture
+15:08:33.546 [TestNG-test-Web-1] [PASS] Click on Capture 
+15:08:33.585 [TestNG-test-Web-1] [INFO] wait for chat tab
+15:09:03.601 [TestNG-test-Web-1] [FAIL] Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@class='inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg px-3 py-1.5 text-sm font-medium transition-colors']") to be visible
+
+15:09:04.180 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+15:09:04.183 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: Not Processed and send question to video Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\progress.js:86:28)
+    at FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\dispatchers\dispatcher.js:91:31)
+    at DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-15899139763625586309\package\lib\server\dispatchers\dispatcher.js:325:39)
+}
+Call log:
+-   - waiting for locator("//button[@class='inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg px-3 py-1.5 text-sm font-medium transition-colors']") to be visible
+

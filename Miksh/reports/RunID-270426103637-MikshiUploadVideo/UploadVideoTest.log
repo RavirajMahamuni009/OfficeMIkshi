@@ -1,0 +1,10 @@
+10:36:47.593 [TestNG-test-Web-1] [INFO] Open Login Page
+10:36:47.902 [TestNG-test-Web-1] [INFO] Wait for Username field
+10:36:47.948 [TestNG-test-Web-1] [INFO] Enter Admin user Name
+10:36:48.005 [TestNG-test-Web-1] [INFO] Enter Admin password
+10:36:48.013 [TestNG-test-Web-1] [INFO] Click on Login button
+10:36:48.311 [TestNG-test-Web-1] [INFO] Starting test method: uploadvideotest#m_689_visionai_login_01
+10:36:48.312 [TestNG-test-Web-1] [INFO] Starting test: uploadvideotest#m_689_visionai_login_01
+10:36:48.360 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+10:36:48.388 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+10:36:48.493 [TestNG-test-Web-1] [INFO] Test UploadVideoTest#M_689_VisionAi_Login_01 completed with status: PASSED

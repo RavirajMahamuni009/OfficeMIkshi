@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="classes" name="Failed suite [PW]" guice-stage="DEVELOPMENT">
+  <parameter name="excelName" value="MinopTandA"/>
+  <parameter name="deviceName" value="chrome"/>
+  <test thread-count="1" parallel="classes" name="Web(failed)">
+    <classes>
+      <class name="pw.test.visionAi.UploadVideoTest">
+        <methods>
+          <include name="BeforeMethodBase"/>
+          <include name="BeforeSuiteBase"/>
+          <include name="M_689_VisionAi_Login_01" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- pw.test.visionAi.UploadVideoTest -->
+    </classes>
+  </test> <!-- Web(failed) -->
+</suite> <!-- Failed suite [PW] -->

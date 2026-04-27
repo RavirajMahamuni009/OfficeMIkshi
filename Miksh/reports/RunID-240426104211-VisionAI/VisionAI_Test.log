@@ -1,0 +1,6 @@
+10:42:20.349 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+10:42:20.349 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+10:42:20.372 [TestNG-test-Web-1] [INFO] This method will verify VisionAI Admin login and dashboard navigation.
+10:42:20.373 [TestNG-test-Web-1] [INFO] dashboard is display
+10:42:20.392 [TestNG-test-Web-1] [PASS] VisionAI dashboard displayed successfully.
+10:42:20.611 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: PASSED

@@ -1,0 +1,27 @@
+14:00:35.324 [TestNG-test-Web-1] [INFO] Open Vision Login Page
+14:00:35.869 [TestNG-test-Web-1] [INFO] Wait Username Field
+14:00:35.915 [TestNG-test-Web-1] [INFO] Enter Username
+14:00:37.935 [TestNG-test-Web-1] [INFO] Enter Password
+14:00:39.955 [TestNG-test-Web-1] [INFO] Click Sign In
+14:00:44.998 [TestNG-test-Web-1] [INFO] Wait Dashboard URL
+14:00:45.137 [TestNG-test-Web-1] [INFO] Starting test method: visionai_test#m_689_visionai_login_01
+14:00:45.138 [TestNG-test-Web-1] [INFO] Starting test: visionai_test#m_689_visionai_login_01
+14:00:45.165 [TestNG-test-Web-1] [INFO] Dashboard is displayed
+14:00:45.169 [TestNG-test-Web-1] [PASS] Dashboard displayed successfully
+14:00:45.209 [TestNG-test-Web-1] [INFO] Clicked on sign in
+14:00:45.260 [TestNG-test-Web-1] [INFO] Clicked on sign in
+14:00:45.303 [TestNG-test-Web-1] [INFO] Clicked on sign in
+14:00:45.335 [TestNG-test-Web-1] [PASS] Clicked upload option
+14:00:45.375 [TestNG-test-Web-1] [INFO] Uploading video file
+14:00:45.391 [TestNG-test-Web-1] [PASS] Video uploaded successfully
+14:00:45.456 [TestNG-test-Web-1] [INFO] click on capture
+14:00:48.849 [TestNG-test-Web-1] [INFO] Clicked on Capture
+14:00:48.882 [TestNG-test-Web-1] [PASS] Click on Capture 
+14:00:48.927 [TestNG-test-Web-1] [INFO] click on capture
+14:00:48.930 [TestNG-test-Web-1] [INFO] Clicked on Capture
+14:00:48.961 [TestNG-test-Web-1] [INFO] Clicked on Capture
+14:00:49.215 [TestNG-test-Web-1] [INFO] Clicked on Chat
+14:00:49.565 [TestNG-test-Web-1] [INFO] question Asked
+14:00:49.571 [TestNG-test-Web-1] [INFO] Clicked on send Tab
+14:00:49.608 [TestNG-test-Web-1] [PASS] Click on Capture 
+14:00:49.685 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: PASSED

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [PW Suite]">
+  <parameter name="headless" value="false"/>
+  <parameter name="excelName" value="MinopTandA"/>
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="Web Tests(failed)">
+    <classes>
+      <class name="pw.tests.GoogleTest">
+        <methods>
+          <include name="verifyGoogleTitle"/>
+          <include name="BeforeMethodBase"/>
+          <include name="BeforeSuiteBase"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- pw.tests.GoogleTest -->
+    </classes>
+  </test> <!-- Web Tests(failed) -->
+</suite> <!-- Failed suite [PW Suite] -->

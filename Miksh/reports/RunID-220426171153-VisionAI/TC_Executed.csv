@@ -1,0 +1,11 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_Minop_Login_01,SKIPPED,2026-04-22,17:12:25,17:12:25,00:00:00,com.microsoft.playwright.PlaywrightException: Error {
+  message='net::ERR_CONNECTION_TIMED_OUT at https://vision.mikshi.ai/dashboard
+  name='Error
+  stack='Error: net::ERR_CONNECTION_TIMED_OUT at https://vision.mikshi.ai/dashboard
+    at FrameSession._navigate (C:\Users\MN001752\AppData\Local\Temp\playwright-java-12032740740695877198\package\lib\server\chromium\crPage.js:465:13)
+    at async Frame.gotoImpl (C:\Users\MN001752\AppData\Local\Temp\playwright-java-12032740740695877198\package\lib\server\frames.js:523:28)
+}
+Call log:
+-   - navigating to "https://vision.mikshi.ai/dashboard" |  waiting until "domcontentloaded"
+

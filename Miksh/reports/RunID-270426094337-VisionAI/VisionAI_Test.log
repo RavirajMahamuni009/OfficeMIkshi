@@ -1,0 +1,3 @@
+09:43:38.512 [TestNG-test-Web-1] [INFO] Test VisionAI_Test#M_689_VisionAi_Login_01 completed with status: FAILED
+09:43:38.514 [TestNG-test-Web-1] [ERROR] M_689_VisionAi_Login_01 -- Failure Reason: 
+Method public void pw.test.visionAi.VisionAI_Test.M_689_VisionAi_Login_01(java.lang.reflect.Method,java.util.Map) requires a @DataProvider named : LoginData

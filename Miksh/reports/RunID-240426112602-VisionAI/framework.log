@@ -1,0 +1,7 @@
+11:26:02.770 [main] [INFO] === SUITE START === PW
+11:26:02.773 [main] [INFO] ======================================
+11:26:02.773 [main] [INFO] Execution Started for Suite: VisionAI
+11:26:02.773 [main] [INFO] ======================================
+11:26:03.600 [main] [INFO] === TEST CONTEXT START === Web
+11:26:03.600 [main] [INFO] Execution started. Rerun mode: false
+11:26:22.075 [main] [INFO] Execution Finished for Suite: PW

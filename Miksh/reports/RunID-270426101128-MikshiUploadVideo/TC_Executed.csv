@@ -1,0 +1,22 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+UploadVideoTest,M_689_VisionAi_Login_01,SKIPPED,2026-04-27,10:11:53,10:11:53,00:00:00,com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page |  context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError:Target page |  context or browser has been closed
+Error
+    at captureRawStack (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\utils\isomorphic\stackTrace.js:32:17)
+    at LongStandingScope._race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\utils\isomorphic\manualPromise.js:87:58)
+    at LongStandingScope.race (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\utils\isomorphic\manualPromise.js:80:17)
+    at C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\utils\isomorphic\manualPromise.js:77:45
+    at Array.map (<anonymous>)
+    at LongStandingScope.raceMultiple (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\utils\isomorphic\manualPromise.js:77:32)
+    at Frame.retryWithProgressAndTimeouts (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\frames.js:882:60)
+    at async Frame.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\frames.js:971:27)
+    at async FrameDispatcher.click (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\dispatchers\frameDispatcher.js:117:12)
+    at async ProgressController.run (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\progress.js:98:22)
+    at async FrameDispatcher._runCommand (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\MN001752\AppData\Local\Temp\playwright-java-11914747575441822981\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("//span[contains(text() | 'Admin')]")
+

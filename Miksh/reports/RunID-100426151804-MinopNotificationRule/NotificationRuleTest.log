@@ -1,0 +1,109 @@
+15:18:24.415 [TestNG-test-Web-1] [INFO] Open Login Page
+15:18:26.642 [TestNG-test-Web-1] [INFO] Click on Employee Tab
+15:18:26.860 [TestNG-test-Web-1] [INFO] Enter Company Code
+15:18:26.912 [TestNG-test-Web-1] [INFO] Enter Employee user Name
+15:18:26.930 [TestNG-test-Web-1] [INFO] Enter Admin Password
+15:18:26.939 [TestNG-test-Web-1] [INFO] Click on Sign In button
+15:18:29.660 [TestNG-test-Web-1] [INFO] Wait for Employee Guidelines text
+15:18:33.836 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_08
+15:18:33.836 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_08
+15:18:33.875 [TestNG-test-Web-1] [INFO]  Adding 2 leave
+15:18:33.875 [TestNG-test-Web-1] [INFO] Wait for leave type 
+15:18:33.883 [TestNG-test-Web-1] [INFO] Click on Add leave tab
+15:18:37.928 [TestNG-test-Web-1] [INFO] wait for element
+15:18:37.930 [TestNG-test-Web-1] [INFO] Click on leave dropdown
+15:18:38.854 [TestNG-test-Web-1] [INFO] select TLleave
+15:18:38.866 [TestNG-test-Web-1] [PASS] Add leave
+15:18:38.949 [TestNG-test-Web-1] [INFO] Click on from date
+15:18:38.996 [TestNG-test-Web-1] [PASS]  clicked from date
+15:18:39.147 [TestNG-test-Web-1] [PASS]  select from date
+15:18:39.190 [TestNG-test-Web-1] [INFO] Click on To  date
+15:18:39.225 [TestNG-test-Web-1] [PASS] clicked to date
+15:18:39.339 [TestNG-test-Web-1] [PASS]  select to date
+15:18:39.376 [TestNG-test-Web-1] [INFO]  enter reason
+15:18:39.384 [TestNG-test-Web-1] [INFO] Click on save tab
+15:18:39.428 [TestNG-test-Web-1] [PASS] leave Apply  done
+15:18:39.494 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_08 completed with status: PASSED
+15:18:43.331 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_09
+15:18:43.331 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_09
+15:18:43.337 [TestNG-test-Web-1] [INFO]  Adding 2 leave
+15:18:43.338 [TestNG-test-Web-1] [INFO] Wait for leave type 
+15:18:43.359 [TestNG-test-Web-1] [INFO] Click on Add leave tab
+15:18:49.501 [TestNG-test-Web-1] [INFO] wait for element
+15:18:49.504 [TestNG-test-Web-1] [INFO] Click on leave dropdown
+15:18:50.423 [TestNG-test-Web-1] [INFO] select TLleave
+15:18:50.432 [TestNG-test-Web-1] [PASS] Add leave
+15:18:50.494 [TestNG-test-Web-1] [INFO] Click on from date
+15:18:50.533 [TestNG-test-Web-1] [PASS]  clicked from date
+15:18:50.669 [TestNG-test-Web-1] [PASS]  select from date
+15:18:50.708 [TestNG-test-Web-1] [INFO] Click on To  date
+15:18:50.749 [TestNG-test-Web-1] [PASS] clicked to date
+15:18:50.862 [TestNG-test-Web-1] [PASS]  select to date
+15:18:50.901 [TestNG-test-Web-1] [INFO]  enter reason
+15:18:50.913 [TestNG-test-Web-1] [INFO] Click on save tab
+15:18:51.543 [TestNG-test-Web-1] [PASS] leave Apply  done
+15:18:51.607 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_09 completed with status: PASSED
+15:18:53.967 [TestNG-test-Web-1] [INFO] Open Login Page
+15:18:54.402 [TestNG-test-Web-1] [INFO] Click on Employee Tab
+15:18:54.482 [TestNG-test-Web-1] [INFO] Enter Company Code
+15:18:54.522 [TestNG-test-Web-1] [INFO] Enter Employee user Name
+15:18:54.530 [TestNG-test-Web-1] [INFO] Enter Admin Password
+15:18:54.541 [TestNG-test-Web-1] [INFO] Click on Sign In button
+15:18:54.964 [TestNG-test-Web-1] [INFO] Wait for Employee Guidelines text
+15:19:04.288 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_10
+15:19:04.288 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_10
+15:19:04.293 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person
+15:19:04.293 [TestNG-test-Web-1] [INFO] Approve leave
+15:19:04.358 [TestNG-test-Web-1] [PASS]  Approve leave
+15:19:04.423 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_10 completed with status: PASSED
+15:19:09.391 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_11
+15:19:09.392 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_11
+15:19:09.398 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person
+15:19:09.398 [TestNG-test-Web-1] [INFO] refresh page
+15:19:16.007 [TestNG-test-Web-1] [INFO] refresh page
+15:19:16.669 [TestNG-test-Web-1] [INFO] Wait for  notification
+15:19:16.688 [TestNG-test-Web-1] [INFO] Click on Notification icon
+15:19:16.760 [TestNG-test-Web-1] [INFO]  web notification is display 
+15:19:16.771 [TestNG-test-Web-1] [PASS] web notification suits to employee 
+15:19:17.188 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_11 completed with status: PASSED
+15:19:21.221 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_12
+15:19:21.221 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_12
+15:19:21.227 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person in his mail ID
+15:19:21.227 [TestNG-test-Web-1] [INFO] refresh page
+15:19:23.075 [TestNG-test-Web-1] [INFO] Navigate to yopmail
+15:19:24.904 [TestNG-test-Web-1] [INFO] Entered reporting person mail
+15:19:24.963 [TestNG-test-Web-1] [INFO] Click on  Arrow
+15:19:25.277 [TestNG-test-Web-1] [INFO]  web notification is display at reporting person mail 
+15:19:25.295 [TestNG-test-Web-1] [INFO]  web notification is display at reporting person mail
+15:19:25.297 [TestNG-test-Web-1] [PASS] web notification suits to reporting person at mail 
+15:19:25.358 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_12 completed with status: PASSED
+15:19:29.359 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_13
+15:19:29.359 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_13
+15:19:29.365 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person
+15:19:29.365 [TestNG-test-Web-1] [INFO] Reject leave
+15:19:29.809 [TestNG-test-Web-1] [INFO]  Enter in Reject leave
+15:19:30.719 [TestNG-test-Web-1] [INFO] reason entered for leave reject
+15:19:30.726 [TestNG-test-Web-1] [INFO] Click on save
+15:19:30.769 [TestNG-test-Web-1] [PASS]  reject leave 
+15:19:30.837 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_13 completed with status: PASSED
+15:19:34.671 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_14
+15:19:34.671 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_14
+15:19:34.676 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person
+15:19:34.676 [TestNG-test-Web-1] [INFO] refresh page
+15:19:45.140 [TestNG-test-Web-1] [INFO] refresh page
+15:19:45.772 [TestNG-test-Web-1] [INFO] Wait for  notification
+15:19:45.790 [TestNG-test-Web-1] [INFO] Click on Notification icon
+15:19:45.835 [TestNG-test-Web-1] [INFO]  web notification is display 
+15:19:45.836 [TestNG-test-Web-1] [PASS] web notification suits to employee 
+15:19:45.904 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_14 completed with status: PASSED
+15:19:49.943 [TestNG-test-Web-1] [INFO] Starting test method: notificationruletest#m_3726_minop_noti_rule_15
+15:19:49.943 [TestNG-test-Web-1] [INFO] Starting test: notificationruletest#m_3726_minop_noti_rule_15
+15:19:49.948 [TestNG-test-Web-1] [INFO] verify when employee Apply leave request then notification suits to reporting person in his mail ID
+15:19:49.948 [TestNG-test-Web-1] [INFO] refresh page
+15:19:55.480 [TestNG-test-Web-1] [INFO] Navigate to yopmail
+15:19:56.410 [TestNG-test-Web-1] [INFO] Entered reporting person mail
+15:19:56.468 [TestNG-test-Web-1] [INFO] Click on  Arrow
+15:19:56.814 [TestNG-test-Web-1] [INFO]  web notification is display at reporting person mail 
+15:19:56.834 [TestNG-test-Web-1] [INFO]  web notification is display at reporting person mail
+15:19:56.837 [TestNG-test-Web-1] [PASS] web notification suits to reporting person at mail 
+15:19:56.897 [TestNG-test-Web-1] [INFO] Test NotificationRuleTest#M_3726_Minop_Noti_Rule_15 completed with status: PASSED

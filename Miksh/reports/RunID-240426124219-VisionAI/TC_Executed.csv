@@ -1,0 +1,2 @@
+TestName,MethodName,Status,Date,StartTime,EndTime,ExecTime,ExMsg
+VisionAI_Test,M_689_VisionAi_Login_01,FAILED,2026-04-24,12:42:40,12:42:41,00:00:01, Not Click on Upload videojava.lang.NullPointerException: Cannot invoke "String.isEmpty()" because "segment" is null
